@@ -1,0 +1,55 @@
+tbody tr td,
+thead tr th{
+    width: 25%;
+    display: flex;
+    justify-content: left;
+    align-items: center;
+    border: 1px solid #ccc;
+}
+thead tr th:nth-of-type(4){
+    justify-content: center;
+}
+.contact_data tbody tr td{
+    font-size: 16px;
+    overflow: hidden;
+    height: 70px;
+    padding: 20px;
+}
+tbody tr:nth-of-type(odd) td{
+    background-color: lightseagreen;
+}
+tbody tr:nth-of-type(even) td{
+    background-color: lightcoral;
+}
+
+tbody tr:nth-of-type(odd) td .Errors{
+    color: red;
+}
+tbody tr:nth-of-type(even) td .Errors{
+    color: greenyellow;
+}
+
+
+tbody tr{
+    width: 100%;
+}
+
+/* .contact_data th:nth-child(4){
+    width: 30.8%;
+} */
+/* td:nth-child(4){
+    width: 30.8%;
+    display: flex;
+    gap: 10px;
+    padding: 10px;
+} */
+.contact_data td:nth-child(4) button{
+    height: 45px;
+    width: 100px;
+}
+.contact_data td:nth-child(4){
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    align-items: center;
+}
